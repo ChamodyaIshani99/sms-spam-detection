@@ -2,6 +2,12 @@
 
 An AI-powered SMS Spam Detection application built using Python and Machine Learning.
 
+## 🚀 Live Demo
+
+Try the application here:
+
+[🛡️ SMS Shield – Live Demo](https://sms-spam-detection-p3eusn6aak3caah2gbgqoh.streamlit.app/)
+
 ## Project Overview
 
 This project classifies SMS messages into two categories:
@@ -24,14 +30,19 @@ Users can enter an SMS message through a web interface and receive a prediction 
 
 ## Machine Learning Workflow
 
-1. Dataset Collection
-2. Data Preprocessing
-3. Exploratory Data Analysis
-4. Train-Test Split
-5. TF-IDF Feature Extraction
-6. Multinomial Naive Bayes Training
-7. Model Evaluation
-8. Custom SMS Prediction
+Dataset Collection – Used the SMS Spam Collection dataset.
+
+Data Preprocessing – Converted text to lowercase, removed punctuation, normalized whitespace, and removed duplicate messages.
+
+Feature Extraction – Converted text messages into numerical features using TF-IDF.
+
+Train-Test Split – Split the dataset into training and testing sets using an 80:20 ratio.
+
+Model Training – Trained a Multinomial Naive Bayes classifier.
+
+Model Evaluation – Evaluated the model using Accuracy, Precision, Recall, F1-score, and a Confusion Matrix.
+
+Deployment – Saved the trained model and vectorizer using Joblib and deployed the application using Streamlit Community Cloud.
 
 ## Model Performance
 
@@ -77,5 +88,28 @@ sms-spam-detection/
 SMS Spam Collection Dataset – UCI Machine Learning Repository.
 
 https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+
+🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+Understanding Supervised Machine Learning.
+
+Working with text classification problems.
+
+Data cleaning and preprocessing.
+
+Feature extraction using TF-IDF.
+
+Training and evaluating classification models.
+
+Understanding Precision, Recall, F1-score, and Accuracy.
+
+Saving and loading ML models using Joblib.
+
+Building interactive applications with Streamlit.
+
+Deploying Machine Learning applications online.
+
 
 
