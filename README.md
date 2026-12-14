@@ -8,6 +8,14 @@ Try the application here:
 
 [🛡️ SMS Shield – Live Demo](https://sms-spam-detection-p3eusn6aak3caah2gbgqoh.streamlit.app/)
 
+## 📝 Project Article
+
+I documented my learning journey and the development process of this project in a Medium article.
+
+**Read the full article:**
+
+[Building My Simple Machine Learning Project: An SMS Spam Detection System Using Python](https://medium.com/@chamodyaishani10/building-my-simple-machine-learning-project-an-sms-spam-detection-system-using-python-846c1c06cb76)
+
 ## Project Overview
 
 This project classifies SMS messages into two categories:
